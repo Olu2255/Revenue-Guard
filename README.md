@@ -1,6 +1,6 @@
 # RevenueGuard AI
 
-RevenueGuard AI is a hackathon MVP for an autonomous revenue intelligence agent.
+RevenueGuard AI is an autonomous revenue intelligence agent.
 
 The demo story is intentionally direct:
 
